@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大阪文青 5 天 4 夜｜2025/9/6–9/10</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @media print {
+            body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .no-print { display: none !important; }
+            header { position: static !important; }
+            .border, .shadow, .rounded-2xl { 
+                box-shadow: none !important; 
+                border: 1px solid #eee !important;
+            }
+            a[href]:after { 
+                content: " (" attr(href) ")"; 
+                font-size: 10px; 
+                color: #555; 
+                word-break: break-all;
+            }
+            .page-break { page-break-before: always; }
+            section { margin-bottom: 1.5rem; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <div id="app-container">
+        <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/90 border-b no-print">
+            <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+                    </span>
+                    <div>
+                        <h1 class="text-lg font-bold leading-tight">大阪文青 5 天 4 夜｜2025/9/6–9/10</h1>
+                        <p class="text-xs text-slate-600" id="origin-name-header"></p>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center gap-2" id="desktop-tabs">
+                    </div>
+            </div>
+        </header>
+
+        <main class="mx-auto max-w-6xl px-4 py-6">
+            <section class="mb-6">
+                <div class="rounded-2xl bg-white p-5 shadow border border-slate-100">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path></svg>
+                            <h2 class="text-base font-semibold">行程預算（不含住宿）</h2>
+                        </div>
+                        <div class="text-sm text-slate-600" id="budget-summary"></div>
+                    </div>
+                    <div class="mt-3 h-3 rounded-full bg-slate-100 overflow-hidden">
+                        <div class="h-full bg-slate-900" id="budget-bar" style="width: 0%"></div>
+                    </div>
+                    <p class="mt-2 text-sm text-slate-500">實際金額依當日票價與點餐為準；每卡項目均提供官網與地圖確認。</p>
+                </div>
+            </section>
+
+            <div class="md:hidden flex items-center gap-2 mb-4 overflow-auto no-print" id="mobile-tabs">
+                </div>
+
+            <div id="day-card-container">
+                </div>
+            
+            <div id="print-container" class="hidden">
+                 </div>
+
+            <section class="mt-6">
+                <div class="rounded-2xl bg-white p-5 shadow border border-slate-100">
+                    <h3 class="text-base font-semibold mb-2 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16.427A6.993 6.993 0 0 0 19 16a7 7 0 1 0-10 6.12"></path><path d="M16 12V3a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v9"></path><path d="M12 12h2"></path><path d="M12 8h4"></path><path d="M12 16h4"></path><path d="m3 11 3-3 3 3"></path><path d="M6 18V8"></path></svg> 實用交通連結</h3>
+                    <ul class="list-disc ml-5 space-y-1 text-[15px]">
+                        <li>南海電鐵（機場・天下茶屋）：<a class="underline" target="_blank" rel="noreferrer" href="https://www.nankai.co.jp/">https://www.nankai.co.jp/</a></li>
+                        <li>阪堺電車（路面電車）官方英文：<a class="underline" target="_blank" rel="noreferrer" href="https://www.hankai.co.jp/sp/english/">https://www.hankai.co.jp/sp/english/</a></li>
+                        <li>關西機場交通（Google 地圖範例路線）：<a class="underline" target="_blank" rel="noreferrer" href="https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E8%A5%BF%E6%88%90%E5%8C%BA%E6%9D%BE3-2-18&destination=%E9%96%A2%E8%A5%BF%E5%9C%8B%E9%9A%9B%E7%A9%BA%E6%B8%AF&travelmode=transit">從住宿一鍵導航到 KIX</a></li>
+                    </ul>
+                    <p class="mt-2 text-sm text-slate-500">提示：所有「從住宿出發」按鈕皆使用 Google Transit，會依即時班次自動規劃路線。</p>
+                </div>
+            </section>
+
+            <section class="mt-6">
+                <div class="rounded-2xl bg-white p-5 shadow border border-slate-100">
+                    <h3 class="text-base font-semibold mb-2 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg> 行前備註</h3>
+                    <ul class="list-disc ml-5 space-y-1 text-[15px]">
+                        <li>開放時間、休館日與票價會調整；請以各官網最新公告為準（本頁已附連結）。</li>
+                        <li>西成區白天散策一般安全；避免夜間深入偏僻處，尊重在地居民與商家。</li>
+                        <li>京都一日建議提早出發，避開熱門景點尖峰；哲學之道屬開放空間，遇雨請備雨具。</li>
+                        <li>粉物與炸物店較受歡迎，晚餐可視情況提早到或於離峰時段用餐。</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section class="mt-6 mb-10">
+                <div class="rounded-2xl bg-white p-5 shadow border border-slate-100">
+                    <h3 class="text-base font-semibold mb-2 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg> 官方/參考連結（節選）</h3>
+                    <div class="grid md:grid-cols-2 gap-x-4 gap-y-2 text-[15px]">
+                         <a class="underline" href="https://www.inoda-coffee.co.jp/english/shop/" target="_blank" rel="noreferrer">INODA COFFEE 本店</a>
+                         <a class="underline" href="https://www.seikosha-books.com/" target="_blank" rel="noreferrer">誠光社 Seikosha</a>
+                         <a class="underline" href="https://omen.co.jp/" target="_blank" rel="noreferrer">名代おめん（銀閣寺）</a>
+                         <a class="underline" href="https://hohohoza.com/" target="_blank" rel="noreferrer">ホホホ座 浄土寺店</a>
+                         <a class="underline" href="https://www.nmao.go.jp/en/" target="_blank" rel="noreferrer">國立國際美術館 NMAO</a>
+                         <a class="underline" href="https://en.osaka-info.jp/spot/tachibana-dori-orange-street/" target="_blank" rel="noreferrer">堀江・橘子街</a>
+                         <a class="underline" href="https://taiyounotou.com/cafe/" target="_blank" rel="noreferrer">cafe 太陽ノ塔</a>
+                         <a class="underline" href="https://en.osaka-info.jp/spot/tenjimbashisuji-shopping-street/" target="_blank" rel="noreferrer">天神橋筋商店街</a>
+                         <a class="underline" href="https://www.sumiyoshitaisha.net/en/" target="_blank" rel="noreferrer">住吉大社</a>
+                         <a class="underline" href="https://www.hankai.co.jp/sp/english/" target="_blank" rel="noreferrer">阪堺電車 英文頁</a>
+                         <a class="underline" href="http://www.kushikatu-daruma.com/" target="_blank" rel="noreferrer">串かつ だるま</a>
+                         <a class="underline" href="https://www.spaworld.co.jp/english/" target="_blank" rel="noreferrer">Spa World 世界大溫泉</a>
+                         <a class="underline" href="https://www.abenoharukas-300.jp/en/observatory/" target="_blank" rel="noreferrer">HARUKAS 300 展望台</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <footer class="py-10 text-center text-sm text-slate-500">
+            <p>© 2025 文青大阪 · 行程作者｜你的旅伴AI</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // --- DATA AND CONFIG ---
+        const ORIGIN_NAME = "庵松 Nishinari（大阪市西成區松3-2-18）";
+        const ORIGIN_ADDR = "大阪府大阪市西成区松3-2-18";
+        const budgetTotal = 70000;
+        let activeDayKey = "D1";
+
+        const icons = {
+            mapPin: `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-1"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>`,
+            clock: `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-1"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>`,
+            link: `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-1"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.72"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.72"></path></svg>`,
+            train: `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-1"><path d="M16 16.427A6.993 6.993 0 0 0 19 16a7 7 0 1 0-10 6.12"></path><path d="M16 12V3a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v9"></path><path d="M12 12h2"></path><path d="M12 8h4"></path><path d="M12 16h4"></path><path d="m3 11 3-3 3 3"></path><path d="M6 18V8"></path></svg>`,
+            printer: `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-1"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect width="12" height="8" x="6" y="14"></rect></svg>`,
+        };
+
+        const gmapPlace = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+        const gmapDirTransit = (destination) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(ORIGIN_ADDR)}&destination=${encodeURIComponent(destination)}&travelmode=transit`;
+
+        const yen = (n) => `¥${n.toLocaleString()}`;
+
+        const days = [
+            {
+                key: "D1", date: "9/6 (六)", title: "京都文藝漫遊（銀閣寺・哲學之道・獨立書店）", color: "bg-rose-50",
+                items: [
+                    { type: "早餐｜老字號咖啡館", name: "イノダコーヒ 本店（INODA COFFEE Main Shop）", addr: "京都市中京区堺町通三条下ル道祐町140", map: gmapPlace("イノダコーヒ 本店 京都市中京区堺町通三条下ル道祐町140"), website: "https://www.inoda-coffee.co.jp/english/shop/", hours: "07:00–18:00（全年無休）", notes: "昭和復古氛圍與招牌阿拉比卡咖啡，京都經典開場。", est: 1200 },
+                    { type: "書店｜獨立選書", name: "誠光社 Seikosha Books", addr: "京都市上京区中町通丸太町上ル俵屋町437", map: gmapPlace("誠光社 京都 上京区 俵屋町437"), website: "https://www.seikosha-books.com/", hours: "10:00–20:00（不定休，以官網公告為準）", notes: "店主擇書風格鮮明；小展覽、文具、ZINE 值得慢慢看。", est: 0 },
+                    { type: "午餐｜烏龍麵", name: "名代おめん 銀閣寺本店（Omen Ginkakuji）", addr: "京都市左京区浄土寺石橋町74", map: gmapPlace("名代おめん 銀閣寺本店 京都市左京区浄土寺石橋町74"), website: "https://omen.co.jp/", hours: "10:30–18:00 等（週四休，依官網）", notes: "蔬菜藥味沾麵清爽，走路可接銀閣寺與哲學之道。", est: 1600 },
+                    { type: "散策｜小店＋選物", name: "哲學之道 → ホホホ座 浄土寺店（書店・雜貨）", addr: "京都市左京区浄土寺馬場町71 Heinest Bldg.1F", map: gmapPlace("ホホホ座 浄土寺店 京都市左京区浄土寺馬場町71"), website: "https://hohohoza.com/", hours: "通常 11:00–19:00（週日休，依官網）", notes: "沿運河石徑漫步拍照，挖寶小誌與藝術選物。", est: 0 },
+                    { type: "晚餐｜大阪粉物", name: "ねぎ焼きやまもと（蔥燒 Yamamoto）梅田EST店", addr: "大阪市北区角田町3-25（EST 商場內）", map: gmapPlace("ねぎ焼きやまもと 梅田EST 大阪市北区角田町3-25"), website: "http://www.negiyaki-yamamoto.com/", hours: "11:30–22:00（依官方公告）", notes: "回大阪後享用發源自大阪的蔥燒與牛筋蔥燒。", est: 1800 },
+                ]
+            },
+            {
+                key: "D2", date: "9/7 (日)", title: "中之島文化建築 × 現代藝術 × 堀江橘子街", color: "bg-amber-50",
+                items: [
+                    { type: "早餐｜河畔咖啡", name: "Brooklyn Roasting Company 北浜店", addr: "大阪市中央区北浜1-1-9 ハウザー北浜ビル1F", map: gmapPlace("Brooklyn Roasting Company 北浜店 大阪市中央区北浜1-1-9"), website: "https://brooklynroasting.jp/", hours: "平日 8:00–20:00；週末 8:00–19:00（以店鋪頁為準）", notes: "堂島川畔早晨咖啡＋貝果，感受上班族日常速度。", est: 900 },
+                    { type: "建築｜重要文化財", name: "大阪市中央公会堂（Osaka City Central Public Hall）", addr: "大阪市北区中之島1-1-27", map: gmapPlace("大阪市中央公会堂 大阪市北区中之島1-1-27"), website: "https://osaka-chuokokaido.jp/english/", hours: "展示室等 9:30–21:30（部分區域；週二有時休館）", notes: "紅磚圓頂的復古名建築，外觀拍照＋地下一層小展。", est: 0 },
+                    { type: "圖書館｜近代建築", name: "大阪府立中之島圖書館（Osaka Prefectural Nakanoshima Library）", addr: "大阪市北区中之島1-2-10", map: gmapPlace("大阪府立中之島図書館 大阪市北区中之島1-2-10"), website: "https://www.library.pref.osaka.jp/site/nakato/english-nakato.html", hours: "平日 9:00–20:00／週六 9:00–17:00（週日休館）", notes: "科林斯柱門廳極美；可入內大廳與閱覽（依規定）。", est: 0 },
+                    { type: "美術館｜現當代", name: "國立國際美術館（The National Museum of Art, Osaka）", addr: "大阪市北区中之島4-2-55", map: gmapPlace("The National Museum of Art Osaka 4-2-55 Nakanoshima"), website: "https://www.nmao.go.jp/en/", hours: "10:00–17:00（週一休）", notes: "前衛不鏽鋼外骨骼地標，依當期特展購票入場。", est: 1200 },
+                    { type: "午後散策｜文創街區", name: "堀江・橘子街（Tachibana-dori / Orange Street）", addr: "大阪市西区南堀江周邊", map: gmapPlace("Orange Street Tachibana-dori Osaka"), website: "https://en.osaka-info.jp/spot/tachibana-dori-orange-street/", hours: "多為 11:00 起各店不同", notes: "設計選物、家具工作室與小咖啡，慢慢逛、慢慢挑。", est: 0 },
+                ]
+            },
+            {
+                key: "D3", date: "9/8 (一)", title: "中崎町老屋小巷 × 文創選物日", color: "bg-emerald-50",
+                items: [
+                    { type: "早餐｜古民家咖啡", name: "cafe 太陽ノ塔 本店（中崎町）", addr: "大阪市北区中崎2-3-12", map: gmapPlace("cafe 太陽ノ塔 本店 大阪市北区中崎2-3-12"), website: "https://taiyounotou.com/cafe/", hours: "多為 9:00 起（依店鋪頁）", notes: "純喫茶風裝潢，厚片吐司與蛋沙拉人氣。", est: 1000 },
+                    { type: "散策｜小店巡禮", name: "中崎町巷弄（天五中崎通商店街 一帶）", addr: "大阪市北区中崎・本庄西 周邊", map: gmapPlace("天五中崎通商店街"), website: "https://taiyounotou.com/", hours: "各店不同，概 11:00 起", notes: "老屋、古著、雜貨、黑膠與小藝廊，挖寶好去處。", est: 0 },
+                    { type: "選物｜歐洲古董", name: "Guignol ギニョール（古董雜貨・藝廊）", addr: "大阪市北区中崎2-3-28", map: gmapPlace("Guignol ギニョール 大阪市北区中崎2-3-28"), website: "http://guignol.jp/", hours: "12:00–19:00（週二休）", notes: "兩層古民家改裝，法德古物與小型展覽。", est: 0 },
+                    { type: "午後散步｜最長拱廊", name: "天神橋筋商店街（2.6km 拱廊街）", addr: "大阪市北区天神橋 1～7 丁目", map: gmapPlace("天神橋筋商店街"), website: "https://en.osaka-info.jp/spot/tenjimbashisuji-shopping-street/", hours: "各店不同", notes: "從天滿站起散步，沿路可吃小點、拍街景。", est: 1000 },
+                ]
+            },
+            {
+                key: "D4", date: "9/9 (二)", title: "南大阪下町：住吉大社 × 路面電車 × 新世界", color: "bg-sky-50",
+                items: [
+                    { type: "早餐｜在地喫茶", name: "（就近任選）昭和風喫茶店@阿倍野/天王寺一帶", addr: "阿倍野・松虫・王子町 周邊", map: gmapPlace("喫茶 大阪 阿倍野 昭和 喫茶店"), website: gmapPlace("喫茶 大阪 阿倍野"), hours: "多為 7:30–18:00（各店不同）", notes: "體驗大阪在地早餐文化，厚蛋三明治＋現煮咖啡。", est: 800 },
+                    { type: "神社｜國寶本殿群", name: "住吉大社（Sumiyoshi Taisha）", addr: "大阪市住吉区住吉2-9-89", map: gmapPlace("住吉大社 大阪市住吉区住吉2-9-89"), website: "https://www.sumiyoshitaisha.net/en/", hours: "4–9月 6:00–17:00（境內全天）", notes: "太鼓橋＋住吉造本殿；清幽、在地人氣高。", est: 0 },
+                    { type: "交通體驗｜路面電車", name: "阪堺電車（Hankai Tramway） → 住吉鳥居前站", addr: "北天下茶屋 ↔ 住吉鳥居前（阪堺上町線/阪堺線）", map: "https://www.hankai.co.jp/english/", website: "https://www.hankai.co.jp/sp/english/", hours: "大約每 10–15 分一班；2025/4/1 起成人單程 ¥240", notes: "從住宿步行至沿線車站搭乘，慢速穿越下町日常。", est: 480 },
+                    { type: "午後散策｜復古娛樂街", name: "新世界・通天閣周邊（Janjan 橫丁 等）", addr: "大阪市浪速区恵美須東 周邊", map: gmapPlace("新世界 通天閣 恵美須東"), website: gmapPlace("通天閣"), hours: "戶外街區自由漫步", notes: "彩色看板與昭和懷舊氛圍；避免尖峰排隊景點。", est: 0 },
+                    { type: "晚餐｜炸串名店", name: "元祖串かつ だるま（新世界 総本店）", addr: "大阪市浪速区恵美須東2-3-9", map: gmapPlace("元祖串かつ だるま 新世界 総本店 恵美須東2-3-9"), website: "http://www.kushikatu-daruma.com/", hours: "概 11:30–22:30（依官網/店頭）", notes: "綜合炸串套餐＋生啤；請遵守『醬汁只沾一次』禮儀。", est: 2200 },
+                    { type: "可選｜泡湯放鬆", name: "Spa World 世界大溫泉（步行可達）", addr: "大阪市浪速区恵美須東3-4-24", map: gmapPlace("Spa World 世界の大温泉 恵美須東3-4-24"), website: "https://www.spaworld.co.jp/english/", hours: "24小時（部分設施時段制）", notes: "入館¥2,000 起；石板浴另計（平日¥800/假日¥1,000）。", est: 2000 },
+                ]
+            },
+            {
+                key: "D5", date: "9/10 (三)", title: "收尾・返程（視航班彈性安排）", color: "bg-indigo-50",
+                items: [
+                    { type: "晨間漫步｜在地商店街", name: "（可選）玉出/鶴見橋商店街 周邊", addr: "西成區 花園町～岸里玉出 一帶", map: gmapPlace("鶴見橋商店街"), website: gmapPlace("岸里玉出 商店街"), hours: "各店不同", notes: "臨走前最後採買零食與和果子，回味庶民大阪。", est: 800 },
+                    { type: "展望台（可選）", name: "あべのハルカス HARUKAS 300", addr: "大阪市阿倍野区阿倍野筋1-1-43", map: gmapPlace("あべのハルカス 300 展望台 阿倍野区阿倍野筋1-1-43"), website: "https://www.abenoharukas-300.jp/en/observatory/", hours: "9:00–22:00（最終入場 30 分前）", notes: "若時間許可，離住宿 10–15 分車程即可登高看大阪。", est: 1800 },
+                    { type: "前往機場", name: "南海電鐵 機場急行 → 關西機場（KIX）", addr: "天下茶屋站 直達 KIX 約 40 分", map: gmapPlace("南海電鉄 天下茶屋 関西空港 行き"), website: "https://www.nankai.co.jp/", hours: "日間約每 20 分一班", notes: "步行 10 分至『天下茶屋站』上車，車資約 ¥920。", est: 920 },
+                ]
+            }
+        ];
+        
+        // --- RENDERING LOGIC ---
+
+        function createItemCard(it) {
+            return `
+                <article class="bg-white rounded-2xl p-4 shadow border border-slate-100">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <div class="text-sm text-slate-500">${it.type}</div>
+                            <h3 class="text-lg font-semibold leading-snug">${it.name}</h3>
+                            <div class="mt-1 flex items-center text-slate-600 text-sm">
+                                ${icons.mapPin} ${it.addr}
+                            </div>
+                            ${it.hours ? `
+                                <div class="mt-1 flex items-center text-slate-600 text-sm">
+                                    ${icons.clock} ${it.hours}
+                                </div>` : ''}
+                        </div>
+                        <div class="text-right min-w-[80px]">
+                            <div class="text-xs text-slate-500">參考花費</div>
+                            <div class="text-base font-bold">${it.est ? yen(it.est) : "—"}</div>
+                        </div>
+                    </div>
+                    ${it.notes ? `<p class="mt-2 text-[15px] leading-relaxed">${it.notes}</p>` : ''}
+                    <div class="mt-3 flex flex-wrap gap-2">
+                        <a class="inline-flex items-center px-3 py-2 rounded-full border text-sm hover:bg-slate-50" href="${it.map}" target="_blank" rel="noreferrer">
+                            ${icons.mapPin} 查看地圖
+                        </a>
+                        ${it.website ? `
+                        <a class="inline-flex items-center px-3 py-2 rounded-full border text-sm hover:bg-slate-50" href="${it.website}" target="_blank" rel="noreferrer">
+                            ${icons.link} 官網/介紹
+                        </a>` : ''}
+                        <a class="inline-flex items-center px-3 py-2 rounded-full border text-sm hover:bg-slate-50" href="${gmapDirTransit(it.addr)}" target="_blank" rel="noreferrer">
+                            ${icons.train} 從住宿出發（大眾運輸）
+                        </a>
+                    </div>
+                </article>
+            `;
+        }
+
+        function createDayCard(day) {
+            return `
+                <section class="rounded-2xl ${day.color} p-5 mb-8 shadow-sm">
+                    <header class="mb-3 flex items-center justify-between">
+                        <div>
+                            <h2 class="text-xl font-bold">${day.key}・${day.date}</h2>
+                            <p class="text-slate-600">${day.title}</p>
+                        </div>
+                    </header>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        ${day.items.map(createItemCard).join('')}
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderActiveDay() {
+            const activeDayData = days.find(d => d.key === activeDayKey);
+            if (activeDayData) {
+                document.getElementById('day-card-container').innerHTML = createDayCard(activeDayData);
+            }
+            updateTabs();
+        }
+
+        function updateTabs() {
+            document.querySelectorAll('#desktop-tabs button, #mobile-tabs button').forEach(btn => {
+                if (btn.dataset.key === activeDayKey) {
+                    btn.className = btn.className.replace('bg-slate-900 text-white border-slate-900', '') + ' bg-slate-900 text-white border-slate-900';
+                } else {
+                    btn.className = btn.className.replace('bg-slate-900 text-white border-slate-900', '');
+                }
+            });
+        }
+        
+        function handleTabClick(key) {
+            activeDayKey = key;
+            renderActiveDay();
+            // Scroll to the main content area on mobile after click
+            if (window.innerWidth < 768) {
+                document.querySelector('main').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function init() {
+            // Set header title
+            document.getElementById('origin-name-header').textContent = `住宿：${ORIGIN_NAME}`;
+
+            // Calculate budget
+            const totalEst = days.flatMap(d => d.items).reduce((sum, it) => sum + (it.est || 0), 0);
+            const remain = Math.max(0, budgetTotal - totalEst);
+            const pct = Math.min(100, Math.round((totalEst / budgetTotal) * 100));
+
+            document.getElementById('budget-summary').innerHTML = `預估花費：<b>${yen(totalEst)}</b>／預算：<b>${yen(budgetTotal)}</b>（餘額 ${yen(remain)}）`;
+            document.getElementById('budget-bar').style.width = `${pct}%`;
+
+            // Render tabs
+            const desktopTabsContainer = document.getElementById('desktop-tabs');
+            const mobileTabsContainer = document.getElementById('mobile-tabs');
+            let desktopTabsHTML = '';
+            let mobileTabsHTML = '';
+
+            days.forEach(d => {
+                const activeClass = d.key === activeDayKey ? "bg-slate-900 text-white border-slate-900" : "";
+                desktopTabsHTML += `<button data-key="${d.key}" onclick="handleTabClick('${d.key}')" class="px-3 py-2 rounded-xl text-sm border hover:bg-slate-50 ${activeClass}">${d.key}</button>`;
+                mobileTabsHTML += `<button data-key="${d.key}" onclick="handleTabClick('${d.key}')" class="px-3 py-2 rounded-xl text-sm border whitespace-nowrap ${activeClass}">${d.key}・${d.date}</button>`;
+            });
+            
+            desktopTabsHTML += `<button onclick="window.print()" class="ml-2 inline-flex items-center px-3 py-2 rounded-xl border text-sm hover:bg-slate-50 no-print">${icons.printer} 列印/存成 PDF</button>`;
+
+            desktopTabsContainer.innerHTML = desktopTabsHTML;
+            mobileTabsContainer.innerHTML = mobileTabsHTML;
+            
+            // Render initial day
+            renderActiveDay();
+            
+            // Prepare content for printing
+            const printContainer = document.getElementById('print-container');
+            printContainer.innerHTML = days.map(day => createDayCard(day)).join('<div class="page-break"></div>');
+        }
+
+        // --- INITIALIZE APP ---
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
